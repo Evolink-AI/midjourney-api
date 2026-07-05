@@ -1,5 +1,14 @@
 # Release Notes
 
+## 0.1.2
+
+Install CTA correction for the real `skills` CLI.
+
+- Replaces the non-executable `skills.sh add evolink-midjourney@latest` primary CTA with `npx skills add https://github.com/Evolink-AI/midjourney-api/tree/main/skills/midjourney-v8-1`.
+- Adds `skills/midjourney-v8-1/` so registry installs include `SKILL.md`, runtime scripts, docs, and examples.
+- Keeps `npx evolink-midjourney@latest -y --path <skills-dir> --no-open` as the direct npm fallback/CLI path.
+- Updates local validation markers so the release audit checks the real primary Agent install command.
+
 ## 0.1.1
 
 Contract compliance release candidate for the EvoLink Skill + API release contract.

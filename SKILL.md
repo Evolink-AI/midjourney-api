@@ -38,7 +38,13 @@ Check whether the API key is present:
 echo $EVOLINK_API_KEY
 ```
 
-If it is missing, ask the user to create or select an EvoLink API key at `https://evolink.ai/dashboard/keys?utm_source=skill&utm_medium=install&utm_campaign=midjourney-v8-1` and set:
+If it is missing, ask the user to create or select an EvoLink API key at:
+
+```text
+EVOLINK_KEY_URL=https://evolink.ai/dashboard/keys?utm_source=skill&utm_medium=install&utm_campaign=midjourney-v8-1
+```
+
+Then set:
 
 ```bash
 export EVOLINK_API_KEY=your_key_here

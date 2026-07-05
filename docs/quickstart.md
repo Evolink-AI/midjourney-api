@@ -7,7 +7,7 @@ This quickstart creates a low-credit Midjourney V8.1 image task through EvoLink,
 Primary Agent install command:
 
 ```bash
-skills.sh add evolink-midjourney@latest
+npx skills add https://github.com/Evolink-AI/midjourney-api/tree/main/skills/midjourney-v8-1
 ```
 
 Fallback direct npm install:

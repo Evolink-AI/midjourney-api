@@ -48,7 +48,7 @@ AI Agent? Use this package as an installable Midjourney V8.1 skill for Codex, He
 Primary Agent install command:
 
 ```bash
-skills.sh add evolink-midjourney@latest
+npx skills add https://github.com/Evolink-AI/midjourney-api/tree/main/skills/midjourney-v8-1
 ```
 
 Direct npm fallback:
@@ -69,7 +69,7 @@ npm install
 
 ## Agent Auto-Install
 
-Agent Auto-Install should use `skills.sh add evolink-midjourney@latest` first. If `skills.sh` is unavailable, run `npx evolink-midjourney@latest -y --path <skills-dir> --no-open`.
+Agent Auto-Install should use `npx skills add https://github.com/Evolink-AI/midjourney-api/tree/main/skills/midjourney-v8-1` first. If the `skills` registry CLI is unavailable, run `npx evolink-midjourney@latest -y --path <skills-dir> --no-open`.
 
 The installer prints `EVOLINK_KEY_URL`, `AGENT_NEXT_ACTION`, `ENV_VAR_EXPORT`, key validation guidance, and two low-credit starter prompts.
 
@@ -150,10 +150,10 @@ Complete examples:
 Use the primary Agent install command:
 
 ```bash
-skills.sh add evolink-midjourney@latest
+npx skills add https://github.com/Evolink-AI/midjourney-api/tree/main/skills/midjourney-v8-1
 ```
 
-If `skills.sh` is unavailable in the current Agent environment, use the direct npm fallback:
+If the `skills` registry CLI is unavailable in the current Agent environment, use the direct npm fallback:
 
 ```bash
 npx evolink-midjourney@latest -y --path ~/.codex/skills --no-open

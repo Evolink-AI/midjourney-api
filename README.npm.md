@@ -7,10 +7,10 @@ Midjourney V8.1 API docs, examples, and an installable agent skill for EvoLink i
 Use the primary Agent install command:
 
 ```bash
-skills.sh add evolink-midjourney@latest
+npx skills add https://github.com/Evolink-AI/midjourney-api/tree/main/skills/midjourney-v8-1
 ```
 
-If `skills.sh` is unavailable, use the direct npm fallback:
+If the `skills` registry CLI is unavailable, use the direct npm fallback:
 
 ```bash
 npx evolink-midjourney@latest -y --path ~/.codex/skills --no-open

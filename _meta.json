@@ -1,7 +1,7 @@
 {
   "name": "Midjourney V8.1 Skill",
   "slug": "midjourney-v8-1",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Agent skill for Midjourney V8.1 image generation, variation, remix, retexture, and background removal through the EvoLink API.",
   "ownerId": "Cheer",
   "publishedAt": 1782743274000,

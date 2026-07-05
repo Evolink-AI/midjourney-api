@@ -23,7 +23,7 @@ Agent install entry for evolink-midjourney.
 
 ## Installation
 
-Use skills.sh add evolink-midjourney first.
+Use npx skills add https://github.com/Evolink-AI/midjourney-api/tree/main/skills/midjourney-v8-1 first.
 
 <a id="agent-auto-install"></a>
 

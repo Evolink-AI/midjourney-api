@@ -1,0 +1,19 @@
+#!/usr/bin/env bash
+
+curl --request POST \
+  --url https://api.evolink.ai/v1/images/generations \
+  --header "Authorization: Bearer ${EVOLINK_API_KEY}" \
+  --header 'Content-Type: application/json' \
+  --header 'X-EvoLink-Source: github' \
+  --header 'X-EvoLink-Skill: midjourney-v8-1' \
+  --header 'X-EvoLink-Package: evolink-midjourney' \
+  --header 'X-EvoLink-Campaign: midjourney-v8-1' \
+  --header 'X-EvoLink-Touchpoint: curl-upscale' \
+  --data '{
+    "model": "mj-v7-upscale",
+    "model_params": {
+      "task_id": "task-unified-xxx",
+      "image_number": 1,
+      "type": "standard"
+    }
+  }'

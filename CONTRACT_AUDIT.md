@@ -45,6 +45,17 @@ Local release candidate: `0.1.1`
 - Added GitHub community files and issue templates.
 - Added release evidence under `reports/skill-release/20260705-midjourney-contract-audit/`.
 
+## 2026-07-06 Install CTA Correction
+
+Follow-up validation against the real `skills` CLI showed that `npx skills add` installs skills from GitHub sources, not npm package names. The prior primary CTA `skills.sh add evolink-midjourney@latest` was therefore not executable as a real Agent install command.
+
+Applied correction for the next release:
+
+- Primary Agent install command: `npx skills add https://github.com/Evolink-AI/midjourney-api/tree/main/skills/midjourney-v8-1`
+- Registry skill directory: `skills/midjourney-v8-1/`, containing `SKILL.md`, runtime scripts, docs, examples, and license.
+- Direct npm fallback: `npx evolink-midjourney@latest -y --path <skills-dir> --no-open`
+- Local release candidate bumped to `0.1.2`.
+
 ## Local Verification
 
 Passed:

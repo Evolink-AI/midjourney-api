@@ -7,10 +7,10 @@ You are an AI agent. Follow these steps to install and verify the Midjourney V8.
 Use the primary Agent install command first:
 
 ```bash
-skills.sh add evolink-midjourney@latest
+npx skills add https://github.com/Evolink-AI/midjourney-api/tree/main/skills/midjourney-v8-1
 ```
 
-If `skills.sh` is unavailable in the current Agent environment, use the direct CLI fallback in silent mode:
+If the `skills` registry CLI is unavailable in the current Agent environment, use the direct CLI fallback in silent mode:
 
 ```bash
 npx evolink-midjourney@latest -y --path {SKILLS_DIR} --no-open
