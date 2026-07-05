@@ -1,0 +1,54 @@
+{
+  "name": "evolink-midjourney",
+  "version": "0.1.1",
+  "description": "Midjourney V8.1 API and agent skill for EvoLink image generation workflows",
+  "readmeFilename": "README.md",
+  "bin": {
+    "evolink-midjourney": "bin/cli.js"
+  },
+  "scripts": {
+    "validate": "python3 scripts/validate_repo.py",
+    "release:stage": "node scripts/prepare-npm-package.mjs",
+    "release:pack": "stage=$(node scripts/prepare-npm-package.mjs) && npm pack --dry-run --json --ignore-scripts \"$stage\"",
+    "release:publish": "stage=$(node scripts/prepare-npm-package.mjs) && cd \"$stage\" && npm publish --access public --auth-type=web"
+  },
+  "files": [
+    "bin/",
+    "SKILL.md",
+    "llms-install.md",
+    "_meta.json",
+    "scripts/",
+    "docs/",
+    "examples/",
+    "assets/banner.jpg",
+    "README.md",
+    "README.npm.md",
+    "LICENSE",
+    "!scripts/validate_repo.py",
+    "!API_REPO_AUDIT.md",
+    "!**/__pycache__/",
+    "!**/*.pyc"
+  ],
+  "keywords": [
+    "midjourney",
+    "midjourney-v8-1",
+    "image-generation",
+    "image-editing",
+    "ai-image",
+    "evolink",
+    "openclaw",
+    "claude-code",
+    "opencode",
+    "agent-skill"
+  ],
+  "author": "EvoLink AI",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Evolink-AI/midjourney-api.git"
+  },
+  "homepage": "https://evolink.ai",
+  "engines": {
+    "node": ">=16"
+  }
+}

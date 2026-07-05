@@ -1,0 +1,14 @@
+.git/
+.github/
+.claude/
+.DS_Store
+.release/
+reports/
+RELEASE_NOTES.md
+CONTRACT_AUDIT.md
+API_REPO_AUDIT.md
+scripts/validate_repo.py
+scripts/prepare-npm-package.mjs
+README.*.md
+**/__pycache__/
+**/*.pyc
