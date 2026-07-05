@@ -12,4 +12,10 @@ fi
 npm pack --dry-run --json --ignore-scripts "$STAGE"
 
 cd "$STAGE"
-npm publish --access public --auth-type=web
+if npm publish --access public --auth-type=web; then
+  :
+else
+  status=$?
+  echo "publish remediation blocked: npm publish failed. If npm reports EOTP, owner browser auth or OTP is required before retry." >&2
+  exit "$status"
+fi
