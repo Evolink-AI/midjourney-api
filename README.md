@@ -97,8 +97,8 @@ Use Midjourney V8.1 image generation in one API call.
   <a href="https://docs.evolink.ai/en/api-manual/image-series/midjourney/mj-v8-1-image-generate?utm_source=github&utm_medium=readme&utm_campaign=midjourney-v8-1"><strong>V8.1 Docs</strong></a> &nbsp;·&nbsp;
   <a href="https://docs.evolink.ai/en/api-manual/image-series/midjourney/midjourney-v8-1-prompt-guide?utm_source=github&utm_medium=readme&utm_campaign=midjourney-v8-1"><strong>Prompt Guide</strong></a> &nbsp;·&nbsp;
   <a href="https://evolink.ai/dashboard/keys?utm_source=github&utm_medium=readme&utm_campaign=midjourney-v8-1"><strong>API Key</strong></a> &nbsp;·&nbsp;
-  <a href="https://github.com/Evolink-AI/awesome-gpt-image-2-API-and-Prompts"><strong>GPT Image Prompts</strong></a> &nbsp;·&nbsp;
-  <a href="https://github.com/Evolink-AI/evolink-media-mcp"><strong>Media MCP</strong></a>
+  <a href="https://github.com/Evolink-AI/GPT-Image-2-Seedance2-Workflow"><strong>GPT Image Prompts</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/Evolink-AI/midjourney-api"><strong>Media MCP</strong></a>
 </p>
 
 ```bash

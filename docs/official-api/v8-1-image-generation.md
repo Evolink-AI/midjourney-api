@@ -1,6 +1,6 @@
 # Midjourney V8.1 Image Generation
 
-Official source: [Midjourney V8.1 Image Generation](https://docs.evolink.ai/en/api-manual/image-series/midjourney/mj-v8-1-image-generate).
+Official source: [Midjourney V8.1 Image Generation](https://docs.evolink.ai/en/api-manual/image-series/midjourney/mj-v8-1-image-generate?utm_source=github&utm_medium=docs&utm_campaign=midjourney-api&utm_content=v8_1_image_generation_docs).
 
 ## Model
 `mj-v8.1`

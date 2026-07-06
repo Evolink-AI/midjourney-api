@@ -1,6 +1,6 @@
 # Midjourney V8.1 Variation
 
-Official source: [Midjourney V8.1 Variation](https://docs.evolink.ai/en/api-manual/image-series/midjourney/mj-v8-1-variation).
+Official source: [Midjourney V8.1 Variation](https://docs.evolink.ai/en/api-manual/image-series/midjourney/mj-v8-1-variation?utm_source=github&utm_medium=docs&utm_campaign=midjourney-api&utm_content=v8_1_variation_docs).
 
 ## Model
 `mj-v8.1-variation`

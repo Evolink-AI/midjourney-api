@@ -1,6 +1,6 @@
 # Midjourney V8.1 Remove Background
 
-Official source: [Midjourney V8.1 Remove Background](https://docs.evolink.ai/en/api-manual/image-series/midjourney/mj-v8-1-remove-bg).
+Official source: [Midjourney V8.1 Remove Background](https://docs.evolink.ai/en/api-manual/image-series/midjourney/mj-v8-1-remove-bg?utm_source=github&utm_medium=docs&utm_campaign=midjourney-api&utm_content=v8_1_remove_background_docs).
 
 ## Model
 `mj-v8.1-remove-bg`

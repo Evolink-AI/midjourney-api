@@ -1,6 +1,6 @@
 # Midjourney V8.1 Canvas Edit
 
-Official source: [Midjourney V8.1 Canvas Edit](https://docs.evolink.ai/en/api-manual/image-series/midjourney/mj-v8-1-edit).
+Official source: [Midjourney V8.1 Canvas Edit](https://docs.evolink.ai/en/api-manual/image-series/midjourney/mj-v8-1-edit?utm_source=github&utm_medium=docs&utm_campaign=midjourney-api&utm_content=v8_1_canvas_edit_docs).
 
 ## Model
 `mj-v8.1-edit`

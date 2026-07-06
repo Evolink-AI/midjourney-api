@@ -4,7 +4,7 @@ This page is versioned. Midjourney V8.1 is the latest path for new integrations,
 
 ## Midjourney V8.1 Prompt Parameters
 
-Official source: [Midjourney V8.1 Prompt Parameter Guide](https://docs.evolink.ai/en/api-manual/image-series/midjourney/midjourney-v8-1-prompt-guide).
+Official source: [Midjourney V8.1 Prompt Parameter Guide](https://docs.evolink.ai/en/api-manual/image-series/midjourney/midjourney-v8-1-prompt-guide?utm_source=github&utm_medium=docs&utm_campaign=midjourney-api&utm_content=v8_1_prompt_parameters_docs).
 
 ### API-level controls
 
